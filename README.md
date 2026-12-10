@@ -1,5 +1,5 @@
-<a><h2> Create SSH key on your PC and add your server>h2/><a/>
-# Step 1, Create ssh key on your PC
+<a><h2>Create SSH key on your PC and add your server<h2/><a/>
+<a><h1>Step 1, Create ssh key on your PC<a/><h1/>
 ```Bash
 ssh-keygen -t ed25519
 ```
