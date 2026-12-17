@@ -17,7 +17,8 @@ And next see public key in file:
 ```Bash
 cat id_ed25519.pub
 ```
-You need copy contents key in command cat id_ed25519.pub
+You need copy contents key in command cat id_ed25519.pub 
+(Command on linux Ctrl+Shift+C)
 # Step 3, install nano (easy text redactor)
 
 
