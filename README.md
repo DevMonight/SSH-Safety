@@ -13,7 +13,11 @@ Open files in hidden folder .ssh:
 ls -la && cd .ssh
 ```
 And next see public key in file:
-
+```Bash
+cat id_ed25519.pub
+```
+You need copy contents key in command cat id_ed25519.pub
+# Step 3, install nano (easy text redactor)
 
 
 Try to log in with an SSH key without turning off the password
