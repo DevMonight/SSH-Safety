@@ -1,8 +1,19 @@
 ## Create SSH key on your PC and add your server<h1/><a/>
+This variant close problem ssh bruteforce and very security
 # Step 1, Create ssh key on your PC
+Create key:
 ```Bash
 ssh-keygen -t ed25519
 ```
-Write Enter to end
+Terminal will write adout creating password, you can will write password or press Enter and off password.
+(*Priority create password*)
 # Step 2
-We need 
+Open files in hidden folder .ssh:
+```Bash
+ls -la && cd .ssh
+```
+And next see public key in file:
+
+
+
+Try to log in with an SSH key without turning off the password
