@@ -6,7 +6,7 @@ Create key:
 ssh-keygen -t ed25519
 ```
 Terminal will write adout creating password, you can will write password or press Enter and off password.
-(*Priority create password*)
+<b>(*Priority create password*)
 # Step 2
 Open files in hidden folder .ssh:
 ```Bash
