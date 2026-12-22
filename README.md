@@ -1,5 +1,11 @@
 ## Create SSH key on your PC and add your server<h1/><a/>
 This variant close problem ssh bruteforce and very security
+# Step 1, Update system
+Write in terminal on your Linux and your server<br>
+this command or copy and paste
+```Bash
+sudo apt update && sudo apt upgrade -y
+```
 # Step 1, Create ssh key on your PC
 Create key:
 ```Bash
@@ -8,7 +14,7 @@ ssh-keygen -t ed25519
 Terminal will write adout creating password, you can will write password or press Enter and off password.
 
 (*Priority create password*)
-# Step 2
+# Step 2, Copy key
 Open files in hidden folder .ssh:
 ```Bash
 ls -la && cd .ssh
@@ -18,7 +24,7 @@ And next see public key in file:
 cat id_ed25519.pub
 ```
 You need copy contents key in command cat id_ed25519.pub<br>
-(Command on linux Ctrl+Shift+C)
+(Command copy on linux Ctrl+Shift+C)
 # Step 3, install nano (easy text redactor)
 
 
