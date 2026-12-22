@@ -32,7 +32,7 @@ sudo apt install nano -y
 ```
 File save = ctrl+O, Exit file = ctrl+X
 # Step 4, add key on server and check
-Add public key on server in the file to folder .ssh
+Add public key on server in the file to folder .ssh<br>
 Going to folder and open configuration file
 
 Try to log in with an SSH key without turning off the password
