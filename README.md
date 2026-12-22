@@ -24,8 +24,11 @@ And next see public key in file:
 cat id_ed25519.pub
 ```
 You need copy contents key in command cat id_ed25519.pub<br>
-(Command copy on linux Ctrl+Shift+C)
+(Command copy on linux Ctrl+Shift+C, paste Ctrl+V)
 # Step 3, install nano (easy text redactor)
-
+Install utility:
+```Bash
+sudo apt install nano -y
+```
 
 Try to log in with an SSH key without turning off the password
