@@ -172,8 +172,6 @@ sudo sshd -t
 sudo systemctl restart ssh
 ```
 
-## Portfolio value
-
-This project demonstrates Ed25519 key creation on Linux and Windows,
+*This project demonstrates Ed25519 key creation on Linux and Windows,
 secure public-key delivery, Ubuntu/Debian SSH server configuration,
-effective-config auditing, network restrictions, and rollback planning.
+effective-config auditing, network restrictions, and rollback planning.*
